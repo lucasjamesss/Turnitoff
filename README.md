@@ -1,4 +1,4 @@
-# Turnitoff
+<h1><img src=".github/banner.png" width="100%" alt="Turnitoff: stops ChatGPT and Claude writing like an AI"></h1>
 
 Makes Claude and ChatGPT stop writing like an AI.
 ## Get it
@@ -100,3 +100,7 @@ Tests: `python3 -m unittest discover -s tests`. After editing the rule text or t
 ## License
 
 MIT.
+
+---
+
+Made by [Lucas James](https://github.com/lucasjamesss), co-founder of [autyr](https://autyr.com).
